@@ -1,0 +1,4 @@
+#checkout-guest-form [name="password"],
+#checkout-guest-form .field-password-policy{
+    display: none !important;
+}
